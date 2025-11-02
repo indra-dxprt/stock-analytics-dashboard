@@ -1,0 +1,20 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS and IDE junk
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Ignore data and environment-specific files
+data/
+.env
+
+# Ignore everything in home directory if nested by mistake
+../../
