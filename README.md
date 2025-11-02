@@ -46,5 +46,9 @@ Start the Streamlit app using the command below:
 
    
     streamlit run app.py
+### Dashboard Overview
+![Dashboard Overview](images/dashboard_overview.png.png)
 
+### Model Comparison
+![Model Comparison](images/model_comparison.png.png)
 
