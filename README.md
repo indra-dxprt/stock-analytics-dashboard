@@ -38,14 +38,13 @@ Before launching the dashboard, make sure all dependencies are installed and you
 
 Run the following command inside your project folder:
 
-    ```bash
     pip install -r requirements.txt
 
 ### 2. Launch the Application
 
 Start the Streamlit app using the command below:
 
-    ```bash
+   
     streamlit run app.py
 
 
